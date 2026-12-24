@@ -1,4 +1,4 @@
 # Cheese scones
 
 Flour, butter, strong cheese, milk.
-Bake until golden.
+Bake at 220 C for 14 minutes, until golden.
