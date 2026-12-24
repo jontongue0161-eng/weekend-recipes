@@ -2,4 +2,4 @@
 
 The recipes we make on Saturdays.
 
-Weekend favourite: [Blueberry pancakes](recipe2.md)
+Weekend favourite: [Blueberry pancakes](lunch/blueberry-pancakes.md)
